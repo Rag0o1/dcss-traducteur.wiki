@@ -2,7 +2,7 @@
 
 # DCSS Traducteur — about this project
 
-A community **French translation of Dungeon Crawl Stone Soup** (DCSS) for the WebTiles version (0.34 / 0.35), delivered as a browser extension (Firefox, Chrome, Edge, Brave, Opera, Vivaldi…).
+A community **French translation of Dungeon Crawl Stone Soup** (DCSS) for the WebTiles version, designed to follow every game version, delivered as a browser extension (Firefox, Chrome, Edge, Brave, Opera, Vivaldi…).
 
 * **It translates in your browser**, using local dictionaries. It sends nothing to anyone. There is no API and no account.
 * **The game itself is unchanged.** The server still sends English; the extension replaces the text on screen with French (menus, messages, monsters, items, spells, gods, descriptions…).
