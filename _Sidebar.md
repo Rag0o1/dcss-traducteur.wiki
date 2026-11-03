@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Installation]]
 - [[Fonctionnement et corrections]]
-- [[Outils et mise à jour]]
+- [[Outils et nouvelles versions]]
 - [[Participer]]
 - [[Historique des versions]]
 - [[English]]

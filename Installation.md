@@ -1,4 +1,4 @@
-**Français** · [[Accueil|Home]] · [[Installation]] · [[Fonctionnement et corrections]] · [[Outils et mise à jour]] · [[Participer]] · [[Historique des versions]] · [[English]]
+**Français** · [[Accueil|Home]] · [[Installation]] · [[Fonctionnement et corrections]] · [[Outils et nouvelles versions]] · [[Participer]] · [[Historique des versions]] · [[English]]
 
 # Installation, navigateur par navigateur
 
@@ -42,7 +42,7 @@ Par défaut l'extension ne tourne que sur `crawl.xtahua.com` et `crawl.develz.or
   "*://votre.serveur.exemple/*"
 ],
 ```
-puis rechargez l'extension. (Le projet vise à suivre toutes les versions du jeu ; juste après la sortie d'une nouvelle version, un peu de texte peut rester en anglais le temps de la mise à jour : voir la page « Outils et mise à jour ».)
+puis rechargez l'extension. (Le projet vise à suivre toutes les versions du jeu ; juste après la sortie d'une nouvelle version, un peu de texte peut rester en anglais le temps de la mise à jour : voir la page « Outils et nouvelles versions ».)
 
 ## Réglages
 `OPTIONS.js` → `nomsDeSorts: "anglais"` (défaut : les noms de sorts restent en anglais comme dans le jeu officiel) ou `"francais"`. Rechargez l'extension et la page après un changement.

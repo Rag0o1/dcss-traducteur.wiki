@@ -1,4 +1,4 @@
-**Français** · [[Accueil|Home]] · [[Installation]] · [[Fonctionnement et corrections]] · [[Outils et mise à jour]] · [[Participer]] · [[Historique des versions]] · [[English]]
+**Français** · [[Accueil|Home]] · [[Installation]] · [[Fonctionnement et corrections]] · [[Outils et nouvelles versions]] · [[Participer]] · [[Historique des versions]] · [[English]]
 
 # Participer — tout le monde est le bienvenu
 

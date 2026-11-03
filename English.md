@@ -15,6 +15,6 @@ Download the latest zip from the [releases page](https://github.com/Rag0o1/dcss-
 ## Help
 * Play, then press `F12` → Console and run `copy(JSON.parse(document.documentElement.dataset.dcssTextesNonTraduits || "[]").join("\n"))` to copy every text that is still in English. Paste the list in an [issue](https://github.com/Rag0o1/dcss-traducteur/issues).
 * Fix or add a translation, then open a pull request.
-* Want another language? Fork the repository; the guide is [[Outils et mise à jour]] (French) and the comments in the code are in French, but the structure is simple.
+* Want another language? Fork the repository; the guide is [[Outils et nouvelles versions]] (French) and the comments in the code are in French, but the structure is simple.
 
 The project documentation is written in French, because the target audience is French-speaking players.
