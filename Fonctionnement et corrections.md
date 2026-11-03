@@ -1,4 +1,4 @@
-**Français** · [[Accueil|Home]] · [[Installation]] · [[Fonctionnement et corrections]] · [[Outils et mise à jour]] · [[Participer]] · [[Historique des versions]] · [English → [[Home-EN]]]
+**Français** · [[Accueil|Home]] · [[Installation]] · [[Fonctionnement et corrections]] · [[Outils et mise à jour]] · [[Participer]] · [[Historique des versions]] · [[English]]
 
 Ce guide explique comment l'extension est organisée et comment corriger ou ajouter une traduction (c'est le fichier `LISEZ-MOI.txt` du dépôt).
 

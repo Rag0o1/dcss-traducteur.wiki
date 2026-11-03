@@ -1,4 +1,4 @@
-**Français** · [[Accueil|Home]] · [[Installation]] · [[Fonctionnement et corrections]] · [[Outils et mise à jour]] · [[Participer]] · [[Historique des versions]] · [English → [[Home-EN]]]
+**Français** · [[Accueil|Home]] · [[Installation]] · [[Fonctionnement et corrections]] · [[Outils et mise à jour]] · [[Participer]] · [[Historique des versions]] · [[English]]
 
 # Numérotation des versions
 
